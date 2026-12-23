@@ -8,7 +8,9 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
-    "langchain[openai]>=1.6.0",
+    "asyncio>=4.0.0",
+    "langchain[mcp,openai]>=1.6.0",
+    "mcp[cli]>=2.4.1",
     "python-dotenv>=1.2.4",
 ]
 
